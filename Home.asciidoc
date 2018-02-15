@@ -1,4 +1,5 @@
-HW4, task 3
+**HW4, task 3**
+
 Our reasoning divides the game in two steps.
 
 Firstly the player is going to eliminate the base with the smallest number in the minumin possible moves, but only if there are alle the 4 bases.
@@ -20,7 +21,7 @@ Row: number of the 2 bases
 9	a	b	x	A	B	x	A	B	x	A
 10	a	b	A	B	x	A	B	x	A	B
 
-Moves:
+*Moves*:
 
 	A -> pick 1 from the base with biggest number
 
@@ -34,7 +35,7 @@ Moves:
 
 	x -> no way to win
 
-Conclusions:
+**Conclusions:**
 
 Once left with 3 bases you can do:
 
